@@ -1,2 +1,2 @@
 # journal 10
-For my second mini-project, I decided to go with the gallery option as an extension to my first one. I plan on using MongoDB to be able to do that. Hopefully, I can copy my original converter and change the saving options to 
+For my second mini-project, I decided to go with the gallery option as an extension to my first one. I plan on using MongoDB to be able to do that. Hopefully, I can copy my original converter and change the saving options to also add the image files so the user can view. Maybe a gallery for both the image and gif formats. I'd like to be able to make it editable, but that is not my current goal.
