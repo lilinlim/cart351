@@ -26,3 +26,9 @@ Changes
 The changes this project has remain in expanding the previous version rather than editing the older code. Like I've mentionned a few times, the main change was the addition of the new gif converter. To take it a bit further, the user can also pick the background and font colour to their saved edited upload. 
 
 For future itinerations, I think I'd add more features to let the user edit the upload. I am not sure how I would begin doing this, but maybe letting them pick the font or type of characters. Another option would be gradient. I also really like the suggestion from class of editing each frame or seeing them all, but the editing one seems tougher. I also think a gallery would be nice.
+
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
