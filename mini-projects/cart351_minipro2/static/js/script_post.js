@@ -22,43 +22,11 @@ window.onload = function () {
                 });
 
                 let resJSON = await res.json();
-                // shows the GIF
-                document.querySelector("#result-image").innerHTML =
-                    `<img src="${resJSON.imagePath}" />`;
+                //shows the image
+                document.querySelector("#result-image").innerHTML = `<img src = ${resJSON.imagePath} />`
 
-                // gets ASCII frames
-                let frames = resJSON.asciiFrames;
-
-                // selects ASCII result container
-                let resultContainer = document.querySelector("#result-container");
-
-                // stops previous animation
-                clearInterval(window.asciiAnimation);
-
-                // starts at first frame
-                let currentFrame = 0;
-
-                // displays first ASCII frame
-                resultContainer.innerHTML = "";
-                let pre = document.createElement("pre");
-                resultContainer.appendChild(pre);
-
-                pre.textContent = frames[currentFrame];
-
-                // animates ASCII frames
-                window.asciiAnimation = setInterval(function () {
-
-                    currentFrame++;
-
-                    // loops back to first frame
-                    if (currentFrame >= frames.length) {
-                        currentFrame = 0;
-                    }
-
-                    // updates ASCII display
-                    pre.textContent = frames[currentFrame];
-
-                }, 100);
+                //fix ascii display  in future
+                document.querySelector("#result-container").innerHTML = `<pre> ${resJSON.asciiArt} </pre>`
                 
                 console.log(resJSON);
             } catch (err) {

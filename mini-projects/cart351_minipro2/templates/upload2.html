@@ -1,0 +1,69 @@
+<!-- FOR GIFS -->
+ <!-- will be a child of base-->
+{% extends "base.html" %}
+<!-- DO NOT FORGET LINKING IT TO THE JS FILE -->
+{% block scriptblock %}
+<script src="{{url_for('static',filename='js/script_post2.js')}}"></script>
+<script src="{{url_for('static',filename='js/colour_options.js')}}"></script>
+{% endblock %}
+
+{% block content %}
+    <div class="formContainer">
+        <!-- REMINDER FORM -->
+        <form id="insertImage">
+            <!-- group the related elements in a form -->
+            <h3> upload a picture to make it ascii ★〜（ゝ。∂๑）! </h3>
+            <fieldset>
+                <p>
+                    <label> upload :</label>
+                    <input type="file" name='the_file' size=10 required />
+                </p>
+
+                <!-- button options for background colour -->
+                <p>
+                    <button type="button" class="button_colour" data-colour="pink"> ~ colour one ~ </button>
+
+                    <button type="button" class="button_colour" data-colour="lightpink"> ~ colour two ~ </button>
+                    
+                    <button type="button" class="button_colour" data-colour="hotpink"> ~ colour three ~ </button>
+
+                    <button type="button" class="button_colour" data-colour="palevioletred"> ~ colour four ~ </button>
+
+                    <button type="button" class="button_colour" data-colour="thistle"> ~ colour five ~ </button>
+
+                    <button type="button" class="button_colour" data-colour="white"> ~ colour six ~ </button>
+                </p>
+
+                <input type="hidden" name="bg_clr" id="backgroundColor" value="pink">
+
+                <!-- button options for font colour -->
+                <p>
+                    <button type="button" class="button_font" data-colour="white"> ~ font one ~ </button>
+
+                    <button type="button" class="button_font" data-colour="black"> ~ font two ~ </button>
+                    
+                    <button type="button" class="button_font" data-colour="grey"> ~ font three ~ </button>
+
+                    <button type="button" class="button_font" data-colour="pink"> ~ font four ~ </button>
+                </p>
+
+                <input type="hidden" name="font_clr" id="fontColor" value="white">
+                
+                <p>
+                    <label></label>
+                    <input id="submitPlant" type="submit" name="submit" value="submit my info" id=buttonS />
+                </p>
+            </fieldset>
+        </form>
+    </div>
+
+
+    <div id="results">
+        <h4> image ✩ pick ur own </h4>
+        <div id="result-image">
+        </div>
+        <h4> ascii ♡ result </h4>
+        <div id="result-container">
+        </div>
+    </div>
+{% endblock %}
